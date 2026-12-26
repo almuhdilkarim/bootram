@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: GPL-2.0-only
 
 project(
-    'mkinitcpio',
+    'bootram',
     version: run_command('tools/dist.sh', 'get-version', check: true).stdout().strip(),
     license: 'GPL-2.0-only',
     license_files: 'LICENSE',
