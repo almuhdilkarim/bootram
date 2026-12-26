@@ -12,7 +12,7 @@ shopt -s extglob
 # needed files/directories
 _d_library=${MKINITCPIO_LIBRARY:-'@INITCPIO_LIBDIR@'}
 _f_functions="${_d_library}/functions"
-_f_config=${MKINITCPIO_CONF:-'@SYSCONFDIR@/bootram/default.conf'}
+_f_config=${MKINITCPIO_CONF:-'@SYSCONFDIR@/bootram.d/default.conf'}
 _d_config="${_f_config}.d"
 _d_hooks=${MKINITCPIO_HOOKS:-'@INITCPIO_SYSCONFDIR@/hooks:@INITCPIO_LIBDIR@/hooks'}
 _d_install=${MKINITCPIO_INSTALL:-'@INITCPIO_SYSCONFDIR@/install:@INITCPIO_LIBDIR@/install'}
@@ -22,7 +22,7 @@ _d_flag_install=
 _d_flag_post=
 _d_firmware=({/usr,}/lib/firmware/updates {/usr,}/lib/firmware)
 _d_fwpath=() # the actual firmware lookup path, a subset of _d_firmware listed above
-_d_presets=${MKINITCPIO_PRESETS:-'@SYSCONFDIR@/bootram'}
+_d_presets=${MKINITCPIO_PRESETS:-'@SYSCONFDIR@/bootram.d'}
 
 # options and runtime data
 _optmoduleroot='' _optgenimg=''
